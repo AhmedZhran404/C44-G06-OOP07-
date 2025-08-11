@@ -8,6 +8,7 @@ namespace Assignment
 {
     internal class Program
     {
+
         static void ProcessDiscount(Discount discount ,decimal price ,int quentity )
         {
             if (discount != null) 
